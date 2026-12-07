@@ -36,11 +36,17 @@ Choose the scope before applying the sections below.
 
 When the user asks to choose, or a new project's visual direction is undecided, show two or three labeled first-viewport mockups before building out the page. Use the same copy, source assets, data, initial state and viewport dimensions for every option. Present the actual rendered images side by side or as individually viewable previews. Vary the focal subject, its scale and position, or the placement and behavior of the main entry point. Each option should remain distinguishable if the typeface and colors are held constant.
 
+Use rendered screenshots when the decision concerns composition or typography. When the choice depends on how a gesture feels, how the screen changes after an action, or where a return leads, give the user a runnable preview of that interaction in the project stack. Include its starting state, the action and its visible outcome. If return behavior matters, make the round trip usable. Exercise the preview with the intended input and share an entry point the user can try.
+
+A written feature plan can establish the workflow while leaving the visual hierarchy open. When that hierarchy is undecided, render the state where the user makes the consequential judgment using real content on desktop and mobile. A result-heavy workflow may need its completed frame as the preview.
+
 For a text-heavy workbench, vary the reading order around the decision. A field matrix supports checking two values, a timeline supports following a handoff, and an evidence view supports tracing a finding to its source. Use one representative record in the same stage across all desktop and mobile previews. If the user then asks about a surface treatment, compare it on the selected layout with the content, type scale and geometry held steady.
 
 Caption each preview with what the user sees first and how they start the primary task. When the user wants to pick, ask which sample to develop and wait for the choice. When the user delegates direction, identify the sample you recommend and continue. A clear reference or a local change goes directly to implementation unless the user requests alternatives.
 
 ## Design Pre-Analysis
+
+When two plausible readings of the request would change what users see first or how they act, tell the user your proposed choice and its visible consequence in one plain sentence before building. For example, “While editing, the code takes the most space. After a check, both results appear beside the lines that produced them.” Keep the choice easy to revise. Proceed when the direction is delegated or the assumption is reversible, and wait when the user asks to choose.
 
 For a new design or full redesign, record these points in a short working brief:
 
@@ -69,11 +75,17 @@ For a brand, culture or music page, inspect the resting frame with controls and 
 
 ### Change the focal point as work progresses
 
+Before choosing a workbench layout, state the relationship a reader should be able to explain using one real record. Place the pieces needed for that explanation within one reading sequence. For a changed result, keep the input, changed source and observed outputs together. Preserve the identity of each run and expose its original evidence.
+
 For a workbench with multiple stages, sketch the first visit, the key intermediate state and the completed result using representative data. For each frame, name the user's immediate decision and the visible evidence they need. Before work starts, group the input with the first available action. After a step succeeds, place its saved result beside the next action. At completion, give the outcome and its supporting values the strongest position. Keep recovery available when an operation fails and show the last confirmed record.
+
+While a new operation is pending, keep the last confirmed result visible with its original input. Identify the pending request separately. Report progress from observable events, or show elapsed time when completion is unknown. Label streamed content as partial until completion. On success, associate the new result with the request that produced it. On cancellation or failure, preserve the confirmed record and make retry available when supported.
+
+When users need to resume or review later, identify which evidence must survive leaving the page. Save the submitted input, relevant source version or snapshot, and observed result together in the appropriate workspace. Refresh and reopen that workspace with a representative record, then answer the same review question using the restored evidence.
 
 For handoffs and comparisons, identify the source of each value independently. Align corresponding fields and show meaningful values with raw detail collapsed. On a narrow comparison table, keep each field’s values adjacent. On a handoff timeline, keep the sender and receiver in sequence and show the same key fields in the same order in both nodes. Distinguish pending, empty and different values in text.
 
-Review actual desktop and mobile frames at those stages with secondary details closed. Read the first visible action or conclusion and point to the evidence for it. If the title, an empty report or a secondary control draws attention first, revise the composition. For before-and-after reviews, use the same scenario, viewport, scroll position and stage in each pair.
+Review actual desktop and mobile frames at those stages with secondary details closed. Read the first visible action or conclusion and point to the evidence for it. If the title, an empty report or a secondary control draws attention first, revise the composition. Pose one concrete reading question whose answer needs the relationship above. Answer it from each rendered frame with secondary details closed, independently of the functional test. For before-and-after reviews on both devices, reuse the exact records, viewport, scroll position and stage in each pair.
 
 ### Compose the scene around an interaction
 
@@ -205,6 +217,8 @@ Match verification to scope. A local repair uses the reproduction and regression
 7. Continue until the primary action works and affected layouts are legible and free of clipping or overflow. Compare aesthetic feedback against the selected preview or supplied reference.
 
 ## Handoff
+
+For a requested source archive or offline package, use the [package delivery guide](references/package-delivery.md).
 
 Final response should be concise and evidence-based:
 
