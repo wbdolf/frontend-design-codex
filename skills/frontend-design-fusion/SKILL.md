@@ -25,16 +25,17 @@ Choose the scope before applying the sections below.
 
 ## Full design workflow
 
-1. Identify the audience, primary action and observable success state. Write the brief below.
-2. Use the supplied visual direction when it is clear. If the direction is open or the user requests a choice, use the preview procedure below.
-3. Build on the project's design system and define the additional patterns needed for this design.
-4. Implement the chosen direction in the existing stack. Verify the primary journey on desktop and mobile.
-5. Fix task-blocking interactions and visible layout defects. Use the selected sample or reference to settle questions of aesthetic preference. If the user wants to change direction, identify the specific composition decision to revisit.
-6. Hand off the working surface with evidence for the checks performed.
+1. Start with a short client conversation. Summarize requirements already supplied and ask about open decisions: who the page serves, what visitors should accomplish, which functions and content it needs, available assets, and any existing brand constraints or references. If the brief is complete, confirm your understanding in one sentence.
+2. If the functions or content are unclear, offer a short, project-specific menu for the client to select, combine or edit. Once the scope is clear, carry it into the previews. Default to a dynamic page unless the client expressly requests a static page: specify what the visitor can do and the visible response, such as filtering records, expanding evidence or moving between scenes. Choose motion that serves the task and respect reduced motion.
+3. Let the client choose art direction and composition together from the rendered previews below. When style is open, express the alternatives through the client’s content in each preview. Obtain the client's approval of a specific preview before extending it to the full page or other routes.
+4. Build on the project's design system and define the additional patterns needed for this design.
+5. Implement the chosen direction in the existing stack. Verify the primary journey on desktop and mobile.
+6. Fix task-blocking interactions and visible layout defects. Use the selected sample or reference to settle questions of aesthetic preference. If the user wants to change direction, identify the specific composition decision to revisit.
+7. Hand off the working surface with evidence for the checks performed.
 
 ### Show directions the user can choose between
 
-When the user asks to choose, or a new project's visual direction is undecided, show two or three labeled first-viewport mockups before building out the page. Use the same copy, source assets, data, initial state and viewport dimensions for every option. Present the actual rendered images side by side or as individually viewable previews. Vary the focal subject, its scale and position, or the placement and behavior of the main entry point. Each option should remain distinguishable if the typeface and colors are held constant.
+For a new page or full redesign, show two or three labeled first-viewport previews on desktop and mobile. With established brand guidelines or a supplied visual reference, keep that visual language consistent and vary hierarchy, layout or the main interaction. Use the same copy, source assets, data, representative workflow state and viewport dimensions for every option. Present the actual rendered images side by side or as individually viewable previews. Vary the focal subject, its scale and position, or the placement and behavior of the main entry point. Each option should remain distinguishable if the typeface and colors are held constant.
 
 Use rendered screenshots when the decision concerns composition or typography. When the choice depends on how a gesture feels, how the screen changes after an action, or where a return leads, give the user a runnable preview of that interaction in the project stack. Include its starting state, the action and its visible outcome. If return behavior matters, make the round trip usable. Exercise the preview with the intended input and share an entry point the user can try.
 
@@ -42,11 +43,11 @@ A written feature plan can establish the workflow while leaving the visual hiera
 
 For a text-heavy workbench, vary the reading order around the decision. A field matrix supports checking two values, a timeline supports following a handoff, and an evidence view supports tracing a finding to its source. Use one representative record in the same stage across all desktop and mobile previews. If the user then asks about a surface treatment, compare it on the selected layout with the content, type scale and geometry held steady.
 
-Caption each preview with what the user sees first and how they start the primary task. When the user wants to pick, ask which sample to develop and wait for the choice. When the user delegates direction, identify the sample you recommend and continue. A clear reference or a local change goes directly to implementation unless the user requests alternatives.
+Caption each preview with what the user sees first and how they start the primary task. Ask which preview the client approves for development and what they want adjusted. If none works, use their feedback to revise the previews and show them again. A recommendation can help the client choose. Wait for their approval before implementation.
 
 ## Design Pre-Analysis
 
-When two plausible readings of the request would change what users see first or how they act, tell the user your proposed choice and its visible consequence in one plain sentence before building. For example, “While editing, the code takes the most space. After a check, both results appear beside the lines that produced them.” Keep the choice easy to revise. Proceed when the direction is delegated or the assumption is reversible, and wait when the user asks to choose.
+When two plausible readings of the request would change what users see first or how they act, tell the user your proposed choice and its visible consequence in one plain sentence before building. For example, “While editing, the code takes the most space. After a check, both results appear beside the lines that produced them.” Keep the choice easy to revise. Use the preview to show the consequence of that choice.
 
 For a new design or full redesign, record these points in a short working brief:
 
