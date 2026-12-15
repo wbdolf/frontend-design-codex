@@ -4,9 +4,19 @@
 
 [在线试演《月亮失物处》](https://wbdolf.github.io/frontend-design-codex/) · [比较三版首屏](https://wbdolf.github.io/frontend-design-codex/editions.html)
 
+## 当前版本 · 6.8 RC8
+
+这一版把动态构图、直接操纵和场景联动放进选稿过程。可以只给一句任务，先看最重要的一次操作会怎样改变画面。需要精确录入、稳定阅读或局部修复时，继续使用现有界面与原生控件。
+
+- [动态构图](skills/frontend-design-fusion/references/moving-composition.md)说明怎样用中间画面比较不同的运动路径，检查遮挡、视距和节奏。
+- [场景联动](skills/frontend-design-fusion/references/scene-coupling.md)区分动作源、受影响的部位和固定参照。
+- [浏览器验收](skills/frontend-design-fusion/references/verify.md)覆盖不同视口、操作中断、减动与返回。更多任务见[专项索引](skills/frontend-design-fusion/references/modules.md)。
+
+RC8 是候选版。开发验证包含投影与拾取、浏览器回归，以及一道相同简报的独立生成对比。单题结果不足以证明跨行业的审美提升。示例剧场和下方客户端加载记录均来自早期版本。旧版随附资料保存在[历史笔记](archive/v1-notes/)。
+
 ## 安装
 
-下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留 `references/`。`agents/openai.yaml` 只提供 Codex 的展示信息，通用设计流程写在 Markdown 中。
+下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留 `references/`、`cases/`、`LICENSE` 和 `NOTICE`。`agents/openai.yaml` 只提供 Codex 的展示信息，通用设计流程写在 Markdown 中。
 
 | 客户端 | 项目级目录（相对于目标项目根目录） | 个人级目录 | 在目标项目的新会话中使用 |
 | --- | --- | --- | --- |
@@ -39,7 +49,7 @@ mkdir -p .github/skills && cp -R "$skill_src" .github/skills/
 
 Windows 也可以用文件管理器将同一个文件夹复制到对应目录。已安装旧版 `frontend-design-codex` 的用户，可先装新版，确认能调用后，将旧目录移出技能搜索路径，并把保存的提示词改用新名称。仓库地址与剧场网址沿用原地址。
 
-## 哪些已经实测
+## 早期版本的客户端实测
 
 以下结果来自 2026-11-21 的 macOS 项目级安装测试。两个 CLI 都使用独立项目和本地测试端点，以核对显式调用时实际送入模型的内容。
 
@@ -58,7 +68,7 @@ Windows 也可以用文件管理器将同一个文件夹复制到对应目录。
 
 > 为互动展览做三版首屏。使用同一套文案和素材，每版采用不同的构图和互动入口。桌面和手机都给我看，我选定方向后再展开整页。
 
-已有明确参考时可直接要求实施。局部修复可指定出错的视口、操作和预期结果。案例复盘见[互动页面](skills/frontend-design-fusion/references/case-review.md)与[港区工作台](skills/frontend-design-fusion/references/port-operations.md)。
+已有明确参考时可直接要求实施。局部修复可指定出错的视口、操作和预期结果。案例复盘见[互动页面](archive/v1-notes/case-review.md)与[港区工作台](archive/v1-notes/port-operations.md)。
 
 ## 试演《月亮失物处》
 

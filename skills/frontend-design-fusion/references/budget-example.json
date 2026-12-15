@@ -1,0 +1,13 @@
+{
+ "baseline":{"agent":300,"total":340,"cpu":46,"bytes":45000,"views":45,"contexts":3},
+ "used":{"agent":320,"total":365,"cpu":48,"bytes":46000,"views":45,"contexts":4},
+ "reserve":{"agent":20,"total":20,"cpu":0,"bytes":0,"views":0,"contexts":1},
+ "costs":{
+  "edit":{"agent":12,"total":17,"cpu":6,"bytes":5500,"views":5,"contexts":0},
+  "extra":{"agent":40,"total":45,"cpu":6,"bytes":5500,"views":5,"contexts":1}
+ },
+ "rows":{
+  "A":{"visual":[9,9,9,9,9,9,9],"test":30,"blocked":false,"fit":false,"required":false,"local":true},
+  "B":{"visual":[7,8,7,8,7,8,7],"test":30,"blocked":false,"fit":true,"required":false,"local":false}
+ }
+}

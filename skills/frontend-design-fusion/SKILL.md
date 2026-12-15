@@ -1,234 +1,76 @@
 ---
 name: frontend-design-fusion
-description: Design and implement frontend interfaces. Use when the user asks to build, redesign, restyle, modernize, or visually polish web components, pages, dashboards, apps, prototypes, games, hero sections, or existing UI, especially when they want non-generic AI aesthetics, strong typography, color, motion, layout, responsive behavior, and browser-verified implementation.
+description: Design, implement, review or refine websites, interactive experiences and product interfaces. Use for landing pages, dashboards, editors, forms, games, visual direction, responsive UI, direct manipulation, gesture and keyboard alternatives, interaction architecture, scene-led experiences, one-line briefs, reference studies, visual storytelling, motion choreography, immersive navigation, scroll-driven scenes, navigation transitions, live results, streaming output and browser-verified frontend work.
 ---
 
-# Frontend Design Fusion
+# Frontend Design Fusion · 6.8 RC8
 
-Use this skill to turn frontend requests into working, production-oriented UI with a clear aesthetic point of view. The goal is not to decorate a default layout. The goal is to design and implement an interface that feels specific to the product, audience, and interaction model.
+先说清访问者想做的决定、第一步以及完成后能看到的证据。沿用项目语言、框架、品牌、数据约定和已有组件。只追问影响结果的缺口。示例的造型、布局、参数仅适用于原项目。
 
-Read linked guides under `references/` relative to this skill directory. Use the current host's available editor, shell, image and browser tools as the task requires. Existing project assets can supply the visual direction. When a capability is unavailable, complete the supported work and identify which requested outputs or runtime checks remain unverified.
+## 按工作范围开始
 
-## Scope the work
+- **只审计**。按[评审](references/review.md)区分实测、转述和推断。给复现路径、影响与优先级，保持源文件不变。
+- **局部修复**。在原视口、输入和状态复现，先留失败证据。只改相关路径，复测原例、相邻尺寸和另一端。小改动到此即可，无需重做选稿。
+- **视觉迭代**。固定内容、媒体、滚动与状态，改变待判断的变量，给同尺度对照图。
+- **新建或改版**。用受众、结果、真实材料、限制、品牌特征写简报。列出需保留的路由、行为、标签、数据和快捷键。按下面的设计流程推进。
 
-- A campaign, download, signup or product landing page needs a visitor decision. Use the [landing page guide](references/landing-pages.md) to shape its message and primary action.
-- A multi-purpose home page needs clear routes to its major destinations. Apply the landing guide to individual campaigns when relevant.
-- For a dashboard, editor or game, start with the task people repeat. Place its controls and feedback where the work happens.
-- For multi-page workspaces, follow one record from discovery through a reversible change and back to its source. Pick the layout for each decision (comparison, investigation, assignment or conflict review). Keep identifiers, status meanings and units consistent across routes. Verify filtered returns, browser Back, reload and a direct detail link.
+## 先判断什么值得看，分开决定内容、构图和操作
 
-Choose the scope before applying the sections below.
+新建、整体改版或同质化反馈，先用[自主构思和选稿](references/design-search.md)。尊重明示结构、既有产品和真实约束。高频工具、精确对照、长文和小修保持稳定、低成本、可达。实际媒体编辑或定时练习保留精确控制。
 
-- **Review only.** Report findings and supporting observations.
-- **Local repair.** Reproduce the reported issue at its original viewport and state. Reuse the current design system, make the smallest change that resolves it, then retest the original case, adjacent layout and the other device size. For mobile overflow, check the widest affected content at the failing width, the neighboring breakpoint and desktop. Finish when the defect is resolved and nearby controls still work.
-- **Focused visual iteration.** Use the selected sample, supplied reference or current screen as the baseline. Change the requested element and compare it in context at the same size and state. A local request can use the preview step below when the user asks to choose.
-- **New design or full redesign.** Follow the full workflow below. For a redesign, inventory existing routes, labels, states and shortcuts first.
+**以空间跨越、发现或叙事变化为核心时，第一份小样先读[动态构图](references/moving-composition.md)**。在同一材料上比较两个确实不同的过程。让最有力量的一次变化先在浏览器发生，再决定外框与文案。只改变画框、排版或颜色的两稿仍算同一过程。用中途可见的关系选稿，把胜出的那段直接延续到成品。与下面的审美和交互检验共用一次小样。
 
-## Full design workflow
+**表达、探索、品牌或故事主导时，编码前必读[审美取舍](references/art-judgment.md)**。一种解释胜出，只保留它解释得好的关系。另画一幅保留同一优点、彻底改变文字与主体关系的构图来挑战它。两幅都带真实操作入口。若普通介绍栏与配图区分离，又无同时阅读操作的具体需要，先实现让内容本身组织视野的方向。标题移到正中、两栏换边、增加特效都不足以解决问题。
 
-1. Start with a short client conversation. Summarize requirements already supplied and ask about open decisions: who the page serves, what visitors should accomplish, which functions and content it needs, available assets, and any existing brand constraints or references. If the brief is complete, confirm your understanding in one sentence.
-2. If the functions or content are unclear, offer a short, project-specific menu for the client to select, combine or edit. Once the scope is clear, carry it into the previews. Default to a dynamic page unless the client expressly requests a static page: specify what the visitor can do and the visible response, such as filtering records, expanding evidence or moving between scenes. Choose motion that serves the task and respect reduced motion.
-3. Let the client choose art direction and composition together from the rendered previews below. When style is open, express the alternatives through the client’s content in each preview. Obtain the client's approval of a specific preview before extending it to the full page or other routes.
-4. Build on the project's design system and define the additional patterns needed for this design.
-5. Implement the chosen direction in the existing stack. Verify the primary journey on desktop and mobile.
-6. Fix task-blocking interactions and visible layout defects. Use the selected sample or reference to settle questions of aesthetic preference. If the user wants to change direction, identify the specific composition decision to revisit.
-7. Hand off the working surface with evidence for the checks performed.
+**内容有先后不等于用户在操作时间。** 未提出媒体或定点复习需求的表达性页面，默认不设置播放外壳、常驻进度条或等待启动的封面。让人直接进入，并能在对象、空间或阅读过程里自然改变或发现事情。不要把点对象启动预演当作操纵对象。控制区先从空白开始，只有任务缺失才加回。持续运动的暂停、键盘、非拖动、减动和退路必须保留，不能借此捆绑整套时间控件。
 
-### Show directions the user can choose between
+共用同一份工作草稿，按需查[体验结构](references/experience-architecture.md)、[构图取舍](references/composition-study.md)、[取景](references/framing.md)。成稿回看开场、转折与结果，复核新增控件及实际主体关系，原样执行了平庸小样也要回修。不要在访客界面展示推演。
 
-For a new page or full redesign, show two or three labeled first-viewport previews on desktop and mobile. With established brand guidelines or a supplied visual reference, keep that visual language consistent and vary hierarchy, layout or the main interaction. Use the same copy, source assets, data, representative workflow state and viewport dimensions for every option. Present the actual rendered images side by side or as individually viewable previews. Vary the focal subject, its scale and position, or the placement and behavior of the main entry point. Each option should remain distinguishable if the typeface and colors are held constant.
+## 在同一份可操作小样中选动作和构图
 
-Use rendered screenshots when the decision concerns composition or typography. When the choice depends on how a gesture feels, how the screen changes after an action, or where a return leads, give the user a runnable preview of that interaction in the project stack. Include its starting state, the action and its visible outcome. If return behavior matters, make the round trip usable. Exercise the preview with the intended input and share an entry point the user can try.
+体验、探索、过程或直接操纵主导时，先读[互动过程与手感](references/interaction-craft.md)。让用户的小动作揭示一条值得继续追问的关系。选稿时优先比较用户能亲手造成什么不同的后果。若所有路径都在启动同一段预演，回到真实材料找能被改变的量。需要快速精确完成任务时缩短路径，普通阅读与录入保持安静。
 
-A written feature plan can establish the workflow while leaving the visual hierarchy open. When that hierarchy is undecided, render the state where the user makes the consequential judgment using real content on desktop and mobile. A result-heavy workflow may need its completed frame as the preview.
+**有空间、材质、尺度变化或生命活动时，先读[场景联动与取舍](references/scene-coupling.md)与[空间和受力](references/physical-scene.md)。** 在定稿和缓存分层前做出一次能打断的完整动作。在最有表现力的瞬间，画面中什么关系发生了变化？什么必须始终留在原处？把最关键的变化关掉再试。若只能看出操纵件自身在动，原本存在的影响却没有抵达相关对象，先修这一处。选择有真实依据的反应，保留远处的安静参照。影响可能止于对象内部，勿编造外界响应。
 
-For a text-heavy workbench, vary the reading order around the decision. A field matrix supports checking two values, a timeline supports following a handoff, and an evidence view supports tracing a finding to its source. Use one representative record in the same stage across all desktop and mobile previews. If the user then asks about a surface treatment, compare it on the selected layout with the content, type scale and geometry held steady.
+实测同一出发状态下不同输入的过程、余效与快速改向。用相同视口和时刻核对接触位置、相关部位与稳定参照。把跟手、余效和用户主动推进的进度分开，保留不用拖动的入口、键盘、减动与退路。用户不操作时观察一遍，排除与动作无关的常驻循环。涉及跨距时先试最容易丢失主体的中间视角。
 
-Caption each preview with what the user sees first and how they start the primary task. Ask which preview the client approves for development and what they want adjusted. If none works, use their feedback to revise the previews and show them again. A recommendation can help the client choose. Wait for their approval before implementation.
+## 只有一句需求时也要主动设计
 
-## Design Pre-Analysis
+新建或整体改版，先依据用户目的、真实材料、使用频率和代价，独立回答三个问题。遮住标题后哪幅画面仍能被认出？用户亲手做什么能发现观看时得不到的东西？哪一次变化使用户重新理解对象，前后凭什么看得出来？答案要落实到画面、操作和可核对的后果。用户无需提供风格、动效或分镜。保持明示的限制，不编造事实，次要缺口用易改的合理假设。小修与审计不扩题。
 
-When two plausible readings of the request would change what users see first or how they act, tell the user your proposed choice and its visible consequence in one plain sentence before building. For example, “While editing, the code takes the most space. After a check, both results appear beside the lines that produced them.” Keep the choice easy to revise. Use the preview to show the consequence of that choice.
+- 提供了视觉或交互参考时，先按[参考研究](references/reference-study.md)亲自走关键过程，停手、继续和逆行。静帧只能证明造型，缺少过程证据时标明局限。没有参考时从任务自身推导，不要求用户补链接。
+- 对品牌表达、现象、故事、空间或探索占主导的任务，无需出现“动画”字样，编码前先读[创意与动态导演](references/creative-direction.md)。比较两种不同事件或视点，选一条做有铺垫、转折、落点和自主接管的可操作分镜。先试最难的一次变化。以表达为主时，首帧留下值得继续的未解关系。交付前实看完整过程，核对入口后的主变化、视角或主体关系如何改变、节奏依据和用户能影响的结果。若只是固定图框逐页同速换图，按导演指南重做最弱的一段再验。已有高效路径的工具把设计重点放在可查验的差异、恢复和速度上。纯阅读允许稳定呈现。推演留在工作区，交付页不展示设计分析。
 
-For a new design or full redesign, record these points in a short working brief:
+## 先定交互方式，再布局
 
-- Purpose: the problem the interface solves and the primary user.
-- Context: landing page, operational app, dashboard, editor, commerce flow, game, or component.
-- Tone: choose one precise direction, such as editorial utility, industrial control room, playful toy-like, luxury restraint, brutalist raw, retro-futuristic, organic/natural, art deco, dense analyst workspace, or calm enterprise tool.
-- Differentiator: the one visual or interaction idea a user should remember.
-- Constraints: framework, existing design system, accessibility, performance, content, data shape, and responsive requirements.
+新建和改版先用一个动词描述用户想对哪个对象做什么。用真实内容试最重要的一次操作，先决定用户的手和视线落在哪里，再放工具栏。静态阅读、精确录入、密集重复操作沿用直接高效的路径。
 
-Use a concept image when composition or art direction is the open question. For an existing interface, start with its real screen and representative data. For a marketing claim about a product feature, prefer a real screenshot or working demonstration. Keep generated artwork illustrative.
+- **对象本身表达位置、范围、顺序、形状或局部差异时**，按[直接操纵与替代路径](references/manipulation.md)比较在对象上操作与外部控件。能少一次视线来回且不妨碍阅读时，优先实现对象上的操作，让变化跟手。提供无需拖动的单指路径和键盘等价操作，保留必要精调。不能靠悬停才能发现。
+- **有空间层级、跨页往返、渐进结果或因动作才成立的后果时**，按[动作与视图的连续性](references/action-flow.md)先做一段可逆的完整过程。说明起点、途中仍成立的事实、到达依据、返回落点。正常动态下，重要视图变化要能看出从哪来、到哪去。只动按钮、直接换树或统一套淡入都不能证明衔接。先验证中间状态再铺开同类页面。
+- **用户需要透过空间、时间或连续变化理解内容时**，先决定哪一处值得用动态表现。用一句话说清“用户控制什么、哪个参照不动、过程中多看懂了什么、如何跳过或退出”。按[场景与探索](references/scene-direction.md)选择层次、取景、变形或局部环境反馈。滚动承担进度或分段时查[滚动编排](references/scroll-flow.md)。先做可读可达的基础路径，再验证一个中段和反向。已有高效原生路径且没有新增信息时，免去运镜、停驻和持续渲染。
 
-## Visual Direction Rules
+## 按风险选择细节
 
-Commit to a direction that fits the domain. Do not mix several moods because they sound impressive.
+按现有界面、数据流与任务判断，无需用户先提到动效。只取命中分支，可叠加。新建与改版先跑通最小片段，审计与小修只看相关路径。简单静页、工具和小修不用额外增加场景、存储或动画。
 
-- SaaS, CRM, admin, analytics, and operational tools should be dense, calm, legible, and workflow-first.
-- Consumer, brand, venue, editorial, and product pages should have a strong first-viewport signal and real visual assets.
-- Games and playful demos can be more expressive, illustrated, and animated, but core rules and controls must work.
-- Existing products should preserve recognizable information architecture before adding visual polish.
+- **主视觉承担吸引或解释，或存在视图切换**。先读[主动作和跨视图衔接](references/motion-focus.md)。说清谁变、哪处能看出差异、什么保持不动。遮住按钮仍要认得出主要变化。进出两端先定同一对象或参照，记录中途返回怎么接手。若选择直切，说明保留了什么操作优势。
+- **内容会增删、替换、延迟到达，或有多步编辑**。先读[内容变化与阅读位置](references/live-content.md)。先做短内容变长、回读中更新和完成后的一步，或草稿切换再返回。区分当前项、旧结果与有效完成。先确定失败退路，再填正常态。只取命中小节。
 
-### Establish the focal point
+## 设计流程（按实际行为选用）
 
-Choose the subject that best demonstrates the page promise. At thumbnail size, check that its silhouette or main detail reads before surrounding panels, borders and labels. Adjust scale, crop, contrast and nearby empty space independently. Recompose for the narrow viewport and inspect the actual crop with the CTA visible. If a claim depends on a detail too small to see, show a close-up, an excerpt or a direct manipulation beside the claim.
+1. 先找决定成败的动作、必须同看的证据和可能的无效选择。让三者决定主体、读序与反馈位置。同时草拟桌面与窄屏。先在最小支持宽高放进最重要的一对「动作和可见后果」，再为两端分别安排视线与操作顺序。系列页面延续品牌，独立客户分别从简报推导。
+2. 独立单稿只用本题获准材料，禁止跨题参照、预分风格或挑优补跑。需要选稿时，固定内容和视口制作两到三组桌面与手机实景，改变主体、比例、读序或入口。去色后仍应容易区分。修正不可用稿，说明第一眼、第一步、代价和推荐理由。依用户选定的预览展开，已授权自主设计时可直接择优并记录依据。委派与独立评审须在授权范围内。
+3. 按已选关系实现，核对实际画面是否仍保留推演中最有价值的特征。文字主导看断行与密度，对象主导看轮廓与操作，比较主导看对应和单位。动态主体另查[动态美术与交接](references/art-in-motion.md)。素材生成或替换查[素材对照](references/art-pair.md)。
+4. 涉及选择或结果，按[控件、主体和结果](references/passage.md)先做一条完整路径。控件、主图、解释与回执同读一份有效状态。区分设定、发生中、已确认和已失效。决定前看得到影响，结果能单独核对，撤回后没有旧信息。
+5. 先核实哪些动作需要单独的控件。让主操作的反馈来自它改变的对象。按住体现受力，松开只表示发出意图，生效依据在对象上。保留稳定热区。有多种入口时区分主次和返回，选中、相邻悬停、按住和焦点分得清。限制旁有原因与恢复方法。工具页遵循已有系统。
+6. 先画动作受约束最强的中间帧。真实机构同一进度求驱动件、从动件与接触光影，保持长度与接合。数据变化保留基准和单位，文字可读。导航只交接有关区域，快速反向由最新意图接管。减动、渲染失败与能力缺失都能直接得到等价终态。
+7. 在桌面与最短窄屏按[浏览器验收](references/verify.md)重走关键变化。在已有选择旁悬停、按住、移出、改选、进入结果再返回。核对原位、变化量、下一步、焦点和失败恢复。检验无效组合、减动与快速反向。先修数据、输入和阅读位置丢失，再修主体、交接和[控件细节](references/controls.md)。记录关键动作的起点、中途、落定与反向证据。没有实际跨页的测试不得报告跨页通过，端点通过不能代替过程验收。
 
-For a brand, culture or music page, inspect the resting frame with controls and motion mentally removed. Look for a composed image: a recognizable subject, a clear light or color relationship, and space for type. Inspect the playing or interactive frame separately. Keep important details and text readable when feedback overlays the artwork.
+## 只选与风险对应的资料
 
-### Change the focal point as work progresses
-
-Before choosing a workbench layout, state the relationship a reader should be able to explain using one real record. Place the pieces needed for that explanation within one reading sequence. For a changed result, keep the input, changed source and observed outputs together. Preserve the identity of each run and expose its original evidence.
-
-For a workbench with multiple stages, sketch the first visit, the key intermediate state and the completed result using representative data. For each frame, name the user's immediate decision and the visible evidence they need. Before work starts, group the input with the first available action. After a step succeeds, place its saved result beside the next action. At completion, give the outcome and its supporting values the strongest position. Keep recovery available when an operation fails and show the last confirmed record.
-
-While a new operation is pending, keep the last confirmed result visible with its original input. Identify the pending request separately. Report progress from observable events, or show elapsed time when completion is unknown. Label streamed content as partial until completion. On success, associate the new result with the request that produced it. On cancellation or failure, preserve the confirmed record and make retry available when supported.
-
-When users need to resume or review later, identify which evidence must survive leaving the page. Save the submitted input, relevant source version or snapshot, and observed result together in the appropriate workspace. Refresh and reopen that workspace with a representative record, then answer the same review question using the restored evidence.
-
-For handoffs and comparisons, identify the source of each value independently. Align corresponding fields and show meaningful values with raw detail collapsed. On a narrow comparison table, keep each field’s values adjacent. On a handoff timeline, keep the sender and receiver in sequence and show the same key fields in the same order in both nodes. Distinguish pending, empty and different values in text.
-
-Review actual desktop and mobile frames at those stages with secondary details closed. Read the first visible action or conclusion and point to the evidence for it. If the title, an empty report or a secondary control draws attention first, revise the composition. Pose one concrete reading question whose answer needs the relationship above. Answer it from each rendered frame with secondary details closed, independently of the functional test. For before-and-after reviews on both devices, reuse the exact records, viewport, scroll position and stage in each pair.
-
-### Compose the scene around an interaction
-
-For a theater, exhibition, music page or other scene-led experience, plan the opening frame and its interaction together while choosing a direction. Mark the first thing the visitor sees, the object they can act on, the cue that makes it discoverable, the visible result and the route back. Record what should persist on return, including the scene, selection and keyboard focus.
-
-For a theater, the lit rope beside the curtain can invite the visitor to raise it. A lit box then opens a side story. Closing the story restores the same act with focus on that box. Give a drag gesture an equivalent named control operable by tap, click and keyboard. In the browser, run the complete enter, act and return sequence separately with a mouse, touch input and the keyboard. Report which inputs were emulated or untested.
-
-Anchor a scene entrance to architecture the visitor can recognize at both viewport sizes. Match its scale, support, light and occlusion to its surroundings. Make the object itself a labeled focusable target. For a journey into another space, find its position in the rendered crop, carry one landmark across the threshold and reverse the path on exit. Preserve the originating scene, scroll position and focus. See the [curtain and balcony case](references/case-review.md#幕布的重量与包厢的入口).
-
-## Style Range Matrix
-
-Use these families as starting points when developing alternatives. Tie each candidate to the audience, task and composition.
-
-Useful direction families:
-
-- Editorial utility: strong type hierarchy, restrained color, print-like rhythm, useful for publishing, research, documentation, and serious brand sites.
-- Industrial control room: dense rows, hard dividers, status color, mono details, useful for operations, monitoring, logistics, and infrastructure tools.
-- Playful toy-like: chunky controls, kinetic motion, friendly color, useful for education, kids, games, and creative demos.
-- Luxury restraint: large negative space, tactile imagery, refined typography, useful for fashion, fragrance, hospitality, and premium products.
-- Brutalist raw: exposed grids, sharp contrast, direct labeling, useful for experimental portfolios, events, and opinionated cultural work.
-- Retro-futuristic: period-specific type, geometric panels, glow used sparingly, useful for music, games, hardware, and speculative products.
-- Organic/natural: soft asymmetry, material texture, botanical or earthy color, useful for wellness, food, environment, and handmade products.
-- Art deco: geometric ornament, high contrast, vertical rhythm, useful for venues, editorial campaigns, and premium event pages.
-- Dense analyst workspace: compact tables, filters, inspectors, charts, and keyboard-friendly flows for professional tools.
-- Clinical calm: high legibility, neutral surfaces, trustworthy states, useful for healthcare, finance, security, and compliance.
-
-## Anti-Generic UI Rules
-
-Avoid generic AI frontend habits. Inspect the patterns relevant to the page and fix the ones that interfere with its purpose:
-
-1. Do not default to purple-blue gradients on white backgrounds.
-2. Do not default to Inter, Roboto, Arial, or system fonts when a distinctive but readable font pairing is appropriate.
-3. Do not use repeated card grids as the main structure unless cards are the actual interaction model.
-4. Do not add hero eyebrow labels, pill soup, fake badges, fake metrics, or logo clouds unless the brief or reference requires them.
-5. Do not make every section a centered headline plus three cards.
-6. Do not make dashboard data into marketing cards when tables, timelines, maps, charts, or inspectors are the real workflow.
-7. Do not add decorative glows, blobs, or gradients that do not clarify hierarchy or brand.
-8. Do not use stock-like generic imagery that could fit any product.
-9. Do not let browser-default control typography appear in buttons, tabs, inputs, sidebars, toolbars, table cells, or status bars.
-10. Do not ship inert controls in app UI; tabs, filters, selections, drawers, and primary actions need visible state.
-11. Do not use tiny low-contrast text to make the design look polished while hurting readability.
-12. Do not use the same type scale, radius, shadows, and palette across unrelated prompts.
-13. Do not hide weak hierarchy behind excessive animation.
-14. Do not use a static screenshot as app UI; keep navigation, text, controls, forms, and tables code-native.
-15. Do not change a true white reference background into cream or gray unless the concept calls for it.
-
-## Design System Extraction
-
-For a new design or full redesign, record the existing tokens and any additions needed for the chosen direction:
-
-- Colors: background, surface, text, muted text, border, accent, semantic states, shadows.
-- Typography: display, heading, body, label, caption, control text, weights, line heights, and fallback fonts.
-- Spacing: page gutters, section rhythm, grid columns, panel padding, control heights, row density.
-- Shape: radii, borders, dividers, elevation, media frame treatment.
-- Components: buttons, links, tabs, filters, rows, cards only where necessary, tables, charts, forms, modals, empty states.
-- Motion: page entrance, hover/focus, selection, reveal, loading, and reduced-motion behavior.
-- Assets: real or generated images, product renders, icons, logos, textures, diagrams, sprites, and their crop/aspect rules.
-
-Map recurring text roles such as headings, body copy, field labels and numeric values to the existing type scale. Check them with actual page text, including long labels and CJK fallback glyphs when applicable. Repeated UI must use shared tokens or reusable components. Differences should be named variants, not one-off copied styling.
-
-### Choose glass for a text-heavy surface
-
-Use light frosting when a panel boundary helps the reader group related evidence, such as the saved record and the received record on a timeline. Prefer a solid reading surface for dense row scanning, extended code or backgrounds whose contrast varies under the text. Keep the text opaque and blur the backdrop. Provide a legible solid fill when blur is unavailable or the reader requests reduced transparency.
-
-On mobile, give the background highlight its own layer. Reduce its opacity or move its brightest edge away from labels and values. Review the actual narrow crop at normal size with raw detail closed: can the reader name an item sent, find what arrived and tell whether they match? If the highlight draws the eye first, soften it again. See the [two-round workbench case](references/workbench-handoff.md) for the three compositions, material comparison and verification example.
-
-### Glass buttons at rest and on press
-
-When a workbench calls for glass controls, inspect the resting button on its actual background with the pointer away. Let the surface pick up the panel tint. Use a narrow reflection near the lit edge and a softer inner rim on the opposite edge to suggest thickness. Keep the label opaque and the center quiet. Check a close-up for material, then a full desktop and mobile frame for hierarchy. Give the next task action clear contrast. If an auxiliary action draws the eye before the data, narrow the highlight and soften the shadow while retaining the translucent center and edge reflection.
-
-On press, compress the surface layer slightly and let it settle after one small rebound. Keep the label, focus ring and hit area stable. Verify mouse press, touch contact, release and cancellation. Preserve native keyboard activation. With reduced motion, show contact through an inset shadow or tone change. See the [worked glass button example](references/workbench-handoff.md#玻璃按钮的静止按压与整页验收) for measured values and the reading check.
-
-### Choose corner radii by role
-
-Start with the project’s component tokens. For new controls, choose the silhouette from the action, control height, density and visual language. A round transport button can distinguish a single icon action; a text CTA may use square or gently rounded corners. Give a segmented selector one group outline, an inset active shape and a visible selected state. Related inner and outer corners should follow their inset. Objects such as paper, data plots and photos can retain their own geometry. Check the label padding, focus ring and hit area with keyboard and touch. Capture the choice as a reusable token when it repeats.
-
-## Implementation Rules
-
-- Follow the repo's framework, routing, component, state, styling, lint, and accessibility patterns.
-- For a new complex frontend without an existing stack, default to React + Vite. For a simple static proof, HTML/CSS/JS is acceptable.
-- Build the real usable surface first. Do not wrap a future app in a marketing shell unless the user asked for a landing page.
-- Preserve user-provided copy, required data, navigation labels, CTA labels, states, and workflows.
-- Prefer existing icon libraries when they match the direction; otherwise write small, clean SVGs with consistent optical size.
-- Use CSS variables or theme tokens for all recurring colors, spacing, and typography.
-- Keep text readable at common desktop and mobile widths. Fix wrapping, clipping, and overlap before final handoff.
-- Add accessibility basics: semantic landmarks, button labels, focus states, sufficient contrast, and `prefers-reduced-motion`.
-- Keep dependencies local to the project. Do not add a package unless it materially improves the result and the user or repo allows it.
-
-## Responsive Rules
-
-Check at least one desktop and one mobile viewport.
-
-- First viewport must fit without clipped primary content.
-- Navigation must collapse or simplify cleanly.
-- Tables, inspectors, editors, and dashboards must preserve scanning value; do not turn every dense surface into stacked cards automatically.
-- Buttons and controls need stable sizes and tap targets.
-- Hero or main workspace text must not overlap imagery, charts, or controls.
-- Fixed or sticky headers count against viewport height.
-
-## Motion Rules
-
-Identify the event, the element that changes and what the user learns. Examples include a layer returning to registration, a drawer revealing its source selection, and a playhead tracking audible time. Use an immediate change when movement adds no information. Keep a still resting state legible.
-
-- When the hero depicts a changing source such as sound, telemetry or a simulation, decide what in the visual can respond to the source itself. Map one perceptible property to actual values. Verify with two contrasting inputs and a paused state. Give the visitor a meaningful way to explore the change when the product supports it.
-- Tie continuous feedback to the underlying value and stop it when activity pauses or ends. Keep gestures interruptible and handle rapid switching.
-- Use a short transition for discrete changes. Keep content and the primary action available throughout.
-- Test keyboard and touch input, rapid reversal and reduced motion. With reduced motion, remove decorative interpolation and preserve state labels and essential progress.
-
-When a subject should feel physical, identify the part that initiates movement, the mass it carries, and the part that follows or settles. Observe a reference at normal speed. Use a short synchronized comparison at the same scale to inspect the silhouette, travel and recovery. Separate the subject from the background when the subject needs to travel through the scene. Define the cue, force, recovery and trailing response in that order. While the source is playing, track a recognizable feature against a fixed landmark on both layouts. Check the direction and distance in screen pixels, including the time after the cue ends. Repeat with the camera locked if camera motion hides the action.
-
-For a pulled material, connect pointer travel to visible slack take-up, local tension and movement at the attachment. Let the body and the weighted free edge follow with different delays and settle under damping. Keep a seam or hem visible to judge deformation. Test a short pull and release, a committed pull, cancellation and a reduced-motion equivalent with the same final state.
-
-For a motion-heavy landing page, measure the resources requested before the primary action, during playback, and under reduced motion. Keep a useful still available while optional animation layers load. Review a worked example in [the print and music page critique](references/case-review.md).
-
-## Workflow and scheduling rules
-
-For queues, assignments and schedules, read the project's requirements and existing conflict logic before labeling a record actionable or a resource available. Check interval endpoints, setup and cleanup buffers, time zone and status transitions where relevant. Verify a boundary case against the stated rule. If sources disagree or omit a rule that changes eligibility, flag the case as unresolved until the rule is clarified. For related operational screens, consult the [port workspace case](references/port-operations.md) as needed.
-
-## Browser Verification
-
-Match verification to scope. A local repair uses the reproduction and regression checks above. For a new design or redesign, verify the running product through its normal entry point in the user-facing preview.
-
-1. Start the local dev server when needed and record the URL.
-2. Open the local target with the host’s browser or the project’s browser automation. Use an available recorder for motion evidence.
-3. Check desktop and mobile widths.
-4. Follow the primary action through to its promised destination or visible result. On forms, try invalid input and correct it. For data views, exercise a relevant empty, pending or error state when it can be reproduced. Use local or simulated data for transactions.
-5. Inspect typography, color, spacing, responsive behavior, icon treatment and asset loading. Reach the main control by keyboard and check its visible focus. Where motion reveals content, check that reduced motion leaves the content visible.
-6. Capture a screenshot when practical and compare it against the concept, reference, or written visual direction.
-7. Continue until the primary action works and affected layouts are legible and free of clipping or overflow. Compare aesthetic feedback against the selected preview or supplied reference.
-
-## Handoff
-
-For a requested source archive or offline package, use the [package delivery guide](references/package-delivery.md).
-
-Final response should be concise and evidence-based:
-
-- Files changed.
-- Browser URL or static file path.
-- Build/test/lint commands run and their result.
-- Desktop and mobile verification method.
-- Core interaction path verified.
-- The visual observations that affected the result. Include the viewport and action for any remaining issue.
-- Intentional deviations or remaining limitations.
-
-Do not claim visual success without browser evidence when the task involves a runnable UI.
+- 涉及订单、预约、报价、工单或效率评估时读[商业任务闭环](references/commercial.md)。先确定确认前的决策证据、提交后的管理动作和失败退路。脚本结果与真人数据分开。
+- 涉及保存、撤销或恢复时读[数据可靠性](references/persistence.md)。本地持久化也要测同源双标签页、拒写和重载。
+- 短屏操作问题查[移动布局](references/mobile-check.md)，模型承担入口时查[三维拾取](references/spatial-actions.md)，渲染与转场问题查[动态表现](references/realtime.md)。连续镜头只在有空间关系时采用，保留用户视角，从当前速度接管，单独验证反向与减动。
+- 需要品牌字形、成套素材或实时材质时，先选决定效果的一处细节，在[美术制作与验证](references/finish-art.md)中只查相应环节。普通业务页沿用现有资源。
+- 新品牌、整站、跨页或独立比较从[专项索引](references/modules.md)选所需步骤。多行业评测先读索引中的独立生成，封存后再比较布局。有新的具体风险再追加。指南之间的链接供定位，避免按引用链全文加载。
+- 完整交付分报功能、主体表现与过程证据。保留原始失败和同条件复验，离线包解压后再走一次。交付入口、构建方式、改动、视觉取舍、实测平台和未测限制。无实测时注明。做评测时记录实际读取的文件、字节、生成耗时和可得的 Token 数据，未知项留空。
