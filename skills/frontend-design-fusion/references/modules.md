@@ -4,6 +4,11 @@
 
 | 要判断的问题 | 资料 |
 |---|---|
+| 多种动效如何共存、互相接管并跨段延续 | [联合动效](orchestration.md) · [专项复核](motion-review.md) |
+| 首屏像操作手册、文案喧宾夺主 | [文案删减](copy-edit.md) |
+| 关键画面、背景造景、视觉变量或组件跨页不一致 | [成品片段](proof.md) · [排版精修](craft.md) |
+| 用户找不到入口、栏目命名、行为文案与结果理解 | [内容与导航](content.md) |
+| 查同任务设计案例，排除不适用的做法 | [按问题检索](case-search.py) · [案例笔记](../cases/index.md) |
 | 接触之后场景缺少回应、联动牵连错误或主次难辨 | [场景联动与取舍](scene-coupling.md) · [区域对照](region-diff.js) |
 | 场景缺乏空间联系、作用力或真实时间反应 | [空间、受力和实时绘制](physical-scene.md) · [可选计算](scene-response.js) |
 | 互动单薄，点了只高亮或瞬移，切换时断开，缺少空间回应 | [互动过程与手感](interaction-craft.md) |

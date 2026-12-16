@@ -4,15 +4,15 @@
 
 [在线试演《月亮失物处》](https://wbdolf.github.io/frontend-design-codex/) · [比较三版首屏](https://wbdolf.github.io/frontend-design-codex/editions.html)
 
-## 当前版本 · 6.8 RC8
+## 当前版本 · 7.2 RC9
 
-这一版把动态构图、直接操纵和场景联动放进选稿过程。可以只给一句任务，先看最重要的一次操作会怎样改变画面。需要精确录入、稳定阅读或局部修复时，继续使用现有界面与原生控件。
+开放式品牌与空间项目先比较主体造型，再用同一份成品素材测试三种可操作的整页构图。重点看转场中段、短窄屏以及用户接管的瞬间。工具、表单与局部修复按任务路径验证，无需制作三案。
 
-- [动态构图](skills/frontend-design-fusion/references/moving-composition.md)说明怎样用中间画面比较不同的运动路径，检查遮挡、视距和节奏。
-- [场景联动](skills/frontend-design-fusion/references/scene-coupling.md)区分动作源、受影响的部位和固定参照。
-- [浏览器验收](skills/frontend-design-fusion/references/verify.md)覆盖不同视口、操作中断、减动与返回。更多任务见[专项索引](skills/frontend-design-fusion/references/modules.md)。
+- [选稿流程](skills/frontend-design-fusion/references/routes.md)分开记录物件选择与整页取舍，允许全部退回。
+- [成品选稿与示例代码](skills/frontend-design-fusion/references/finalists.md)说明如何采集原尺寸、遮字、正向与反向帧。可选的 [Playwright 辅助脚本](skills/frontend-design-fusion/references/finalists.cjs)由项目测试驱动调用。
+- [动态分镜](skills/frontend-design-fusion/references/blocking.md)覆盖等距反拖、取消、返回与减动。[浏览器验收](skills/frontend-design-fusion/references/verify.md)和[专项索引](skills/frontend-design-fusion/references/modules.md)提供其余检查方法。
 
-RC8 是候选版。开发验证包含投影与拾取、浏览器回归，以及一道相同简报的独立生成对比。单题结果不足以证明跨行业的审美提升。示例剧场和下方客户端加载记录均来自早期版本。旧版随附资料保存在[历史笔记](archive/v1-notes/)。
+RC9 为候选版。已有样例回归与单题三案试验不能证明跨行业审美提升。下方剧场和客户端加载记录来自早期版本。旧版随附资料保存在[历史笔记](archive/v1-notes/)。
 
 ## 安装
 
