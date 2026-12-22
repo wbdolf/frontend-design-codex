@@ -1,6 +1,6 @@
 // Use only on a disposable local test page. No dependencies.
 function enlarge(){
- if(window.__fitObserver)return
+ if(window.__fitObserver)return window.__fitObserver.refresh()
  const saved=new WeakMap()
  function scale(){
   const nodes=[...document.querySelectorAll('body,body *:not(svg *)')]
@@ -13,6 +13,8 @@ function enlarge(){
  }
  scale()
  window.__fitObserver=new MutationObserver(ms=>{if(ms.some(m=>[...m.addedNodes].some(n=>n.nodeType===1&&!n.closest('svg'))))scale()})
+ window.__fitObserver.refresh=scale
+ window.addEventListener('resize',scale)
  window.__fitObserver.observe(document.body,{childList:true,subtree:true})
 }
 function inspect(){

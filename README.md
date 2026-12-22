@@ -4,19 +4,19 @@
 
 [在线试演《月亮失物处》](https://wbdolf.github.io/frontend-design-codex/) · [比较三版首屏](https://wbdolf.github.io/frontend-design-codex/editions.html)
 
-## 当前版本 · 7.2 RC9
+## 当前版本 · 8.1 RC1
 
-开放式品牌与空间项目先比较主体造型，再用同一份成品素材测试三种可操作的整页构图。重点看转场中段、短窄屏以及用户接管的瞬间。工具、表单与局部修复按任务路径验证，无需制作三案。
+从三个角度探索构图，在手机与桌面上分别设计任务过程。让用户在操作时看到基准值、变化量与未变对象，验证取消、失败、重试和返回。
 
-- [选稿流程](skills/frontend-design-fusion/references/routes.md)分开记录物件选择与整页取舍，允许全部退回。
-- [成品选稿与示例代码](skills/frontend-design-fusion/references/finalists.md)说明如何采集原尺寸、遮字、正向与反向帧。可选的 [Playwright 辅助脚本](skills/frontend-design-fusion/references/finalists.cjs)由项目测试驱动调用。
-- [动态分镜](skills/frontend-design-fusion/references/blocking.md)覆盖等距反拖、取消、返回与减动。[浏览器验收](skills/frontend-design-fusion/references/verify.md)和[专项索引](skills/frontend-design-fusion/references/modules.md)提供其余检查方法。
+- [构思](skills/frontend-design-fusion/studio/search.md) · [单手操作](skills/frontend-design-fusion/studio/palm.md) · [专业决策](skills/frontend-design-fusion/studio/decision.md)
+- [场景交互](skills/frontend-design-fusion/studio/stage.md) · [可选联动控制](skills/frontend-design-fusion/studio/link.js) · [浏览器复核](skills/frontend-design-fusion/studio/check.md)
+- [预发布包及测试边界](https://github.com/wbdolf/frontend-design-codex/releases/tag/v8.1.0-rc.1) 提供 RC1 参评原版、X 重构实验与 P1 交互实验。仓库主目录使用 RC1。
 
-RC9 为候选版。已有样例回归与单题三案试验不能证明跨行业审美提升。下方剧场和客户端加载记录来自早期版本。旧版随附资料保存在[历史笔记](archive/v1-notes/)。
+32 题 AI 盲测中，8.1 在 11 题获得图板多数，在 10 题获得实操首选。尚未验证真人及真机表现。下方剧场与客户端加载记录来自早期版本。[历史笔记](archive/v1-notes/)
 
 ## 安装
 
-下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留 `references/`、`cases/`、`LICENSE` 和 `NOTICE`。`agents/openai.yaml` 只提供 Codex 的展示信息，通用设计流程写在 Markdown 中。
+下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留 `studio/`、`creative/`、`references/`、`cases/`、`LICENSE` 和 `NOTICE`。`agents/openai.yaml` 只提供 Codex 的展示信息，通用设计流程写在 Markdown 中。
 
 | 客户端 | 项目级目录（相对于目标项目根目录） | 个人级目录 | 在目标项目的新会话中使用 |
 | --- | --- | --- | --- |
