@@ -1,0 +1,9 @@
+dialog.reader{box-sizing:border-box;margin:auto;padding:0;border:0;inline-size:min(46rem,96vw);max-inline-size:96vw;max-block-size:92vh;max-block-size:calc(100dvh - max(16px,env(safe-area-inset-top)) - max(16px,env(safe-area-inset-bottom)));overflow:hidden}
+dialog.reader[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog.reader>header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:6px 10px;position:relative;z-index:1}
+dialog.reader>header>:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:0}
+dialog.reader [data-dismiss]{min-width:44px;min-height:44px;position:relative;touch-action:manipulation}
+dialog.reader [data-dismiss]>*{pointer-events:none}
+dialog.reader [data-body]{overflow:auto;min-height:0;min-width:0;overscroll-behavior:contain;overflow-wrap:anywhere;padding:1rem}
+dialog.reader [data-body] :is(pre,table){max-inline-size:100%;display:block;overflow:auto}
+dialog.reader::backdrop{background:rgb(9 14 18/.56)}

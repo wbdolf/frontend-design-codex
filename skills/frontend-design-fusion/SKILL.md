@@ -1,25 +1,22 @@
 ---
 name: frontend-design-fusion
-description: Design, implement, critique and refine responsive websites, mobile experiences, brand art, interactive spaces and professional tools. Covers creative direction, product workflows, Chinese typography, direct manipulation, WebGL, motion, accessibility and browser verification.
+description: Design, implement, critique and verify distinctive responsive websites, interactive art, professional tools, multi-page products and real-time 3D experiences. Use for frontend design, UI implementation, visual refinement, mobile interaction, browser testing and design comparisons.
 ---
 
-# Frontend Design Fusion · 8.1 RC1
+# Frontend Design Fusion · 8.5 P2 开发候选
 
-从用户真正要改变的东西开始。做到意外、精美、好懂、可靠。先遵守用户目标、已有品牌、无障碍习惯、技术约束与数据权限。纯审计只[评审](references/review.md)，小修复现后最小改动。新作先用下面的三步把最难的片段做完整，再扩展。限时允许文字小样，过程留在工作区。按需读一份深入材料。
+先回答两件事。访问者要做什么判断？哪一处可见的变化能证明他做对了？用项目语言、真实内容与既有技术栈。尊重品牌、无障碍、权限和数据边界。过程材料留在工作区。只有用户授权才委派，自己复核不能称独立盲评。
 
-## 1　让每道题拥有自己的解法
+## 决定工作量
+局部修复先复现，保留相邻优势，以最短路径验证。审计只给证据和建议。完整新作、整站改版按[交付深度](foundation/product.md)选择范围。先确认关键用途和约束，已明确的不重问。用户要求先选方向时展示桌面与手机成对预览、关键操作及取舍，等选定再扩展。已授权直接实施则自主选择并简述理由。按需只读下方命中分支。
 
-暂时把题名藏起来。写出必需的因果关系。预测其他优秀设计者也会选的「主角＋机位＋手势」，同时拿掉其中至少两项。第一案从行业中真实的器具和记号出发；第二案换到罕见视点，让用户从内部、背面、边缘或过去看对象；第三案完全自由。先看三幅黑白剪影与动作中点。若三案还是一样的阅读顺序和手的落点，推翻其中两案。保留不可替代的行业惯例。多作品时主动改变形状、动词与时间顺序。
+## 在首稿定型以前
+1. 从用户的一条真实任务倒推内容和对象。先定[主导方向](foundation/lead.md)，给出最有吸引力的一帧和最易出错的一步。高完成度项目让[独立候选](exploration/select.md)用相同数据和目标竞争。把最强异案最关键的一步做出来，再决定主路线。
+2. 为选案留一条可复验记录。写明用户先看到什么、动哪个对象、什么改变、如何纠错。首个可运行片段对照这四项。若独特点已经消失，先查数据、资产或实现限制，再改片段或重选。不能靠沿用案号表示继承。
+3. 一起打磨[构图与资产](art/direction.md)、[手机构图](mobile/hand.md)和[操作反馈](interaction/behavior.md)。在副页、错误或结果中挑最弱的一屏，与主页面一起实现。用户进入、判断、操作、核对和返回后仍能识别同一对象。先走通再铺开。避免把每个项目做成相同的导航、卡片和底栏。
 
-拿最有价值的一案做一段精修。先放真正的产品、内容或数据，再把类型、尺度和操作刻到对象上。标题服从构图，留白有用途。用自己画的部件、可信的材质、方向光、标注与细节建立记忆点。让画面有大胆的视觉取舍，拒绝无差别的标签、说明、卡片、拟态控件和万能底部滑杆。作品集、重大创新与获授权的独立创作按[竞选](studio/search.md)实做并淘汰。
-
-## 2　分别设计两种握持与观察方式
-
-先独立画 390 宽的过程与结果，写明拇指落在哪，手遮住它之后还能看见什么；再从空白画 1440 宽。手机保留最大价值：明确可抓部位、短名和单位、当前值与固定参照、返回及唯一主动作。不靠悬停。靠近拇指的控制与上方的反馈分离。给长比较做逐处差异与同屏原文，给近景保留模式和读数，给失败保留未改对象和重试理由。桌面扩展空间、精度和并行关系。共享状态和品牌，不必共享镜头。手机项目读[单手体验](studio/palm.md)。
-
-## 3　令每个动作传递新的信息
-
-- 展示与空间按[场景](studio/stage.md)。移动穿过整个场景就能连续观察真实关系，近处预告，直接抓取使主体与关联对象一起改变；放手留下可读结果。让细节从原物揭开，能倒回。纯跟光、无关漂移不算。文章按[阅读](references/scroll-flow.md)支持跳读与回程。
-- 对工具按[工作判断](studio/decision.md)。用户指向整个图面、对象或行即可在至少另一处预览具体后果，显示相对参照的增减、方向和不变项，离开恢复，点选锁定。提供精确调整、键盘与触控等价操作。可选用[联动控制](studio/link.js)。让资料直接回答用户的判断题。
-- 有写操作，立即实现[长按保护](references/commit-regression.md)。捕获阶段过滤提交、重试的 Enter 与空格 e.repeat，防双击和并发。失败保留原值、草稿与旁观对象。对象、模板、修订和请求分开核对，旧结果进历史。明确本地模拟的边界。
-- 观察、试探、承诺、撤销有区别。支持反向、取消与重入，保留原生滚动。动效可停可减，在重复操作时缩短。输出前按[实测](studio/check.md)找最贵的失败，允许重画。说明已测与未测，不虚构证据。
+## 按风险追加一个检查
+- 多页、长文或弹层读[页面连续性](continuity/pages.md)。编辑器、生成工具或异步任务读[专业工作台](professional/desk.md)。
+- 动画、拖拽或拆装读[运动路径](motion/path.md)。材质、产品摄影、实时三维另读[实时画质与空间操作](art/realtime.md)。普通网页无需引入三维。
+- 保留可运行首稿，针对一个可推翻主案的[反例](critique/challenge.md)做[分级返工](reconstruction/rebuild.md)。同条件比较目标、代价和原优势。改动有损时局部回退。
+- 用[交付验收](verification/finish.md)检查真实结果。版本对比、匿名评审、重复生成才用[对照方法](verification/compare.md)。区分已实测、仅推测、未覆盖和已失败。不能以截图证明交互或把单稿精修当作稳定生成能力。
