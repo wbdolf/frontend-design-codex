@@ -16,6 +16,12 @@
 
 [历史版本 8.5 P2](https://github.com/wbdolf/frontend-design-codex/releases/tag/v8.5.0-p2)
 
+## DeepSeek Harness 插件安装
+
+在插件管理中选择 Git 仓库，填写 `https://github.com/wbdolf/frontend-design-codex`。启用组合包后在新会话中查找 `frontend-design-fusion`。插件直接读取同一份 SKILL.md 和配套资源，无需构建。已有同名项目或用户技能时，优先使用本地副本。
+
+如果旧安装提示“这个包没有声明组合包”，请重新从更新后的仓库安装，确认获取了带有 `dsh.bundle` 的版本。
+
 ## 安装
 
 下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留包内所有模块目录、`LICENSE` 和 `NOTICE`。从早期版本升级时，先把旧目录备份到技能搜索路径外，再复制整个新目录，避免混入已移除的模块。`agents/openai.yaml` 提供 Codex 的展示信息与自动调用设置，通用设计流程写在 Markdown 中。

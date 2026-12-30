@@ -1,0 +1,9 @@
+{
+  "name": "frontend-design-codex",
+  "version": "10.7.0",
+  "description": "GENESIS OMEGA frontend-design-fusion skill for DeepSeek Harness",
+  "license": "Apache-2.0",
+  "main": "./deepseek.mjs",
+  "files": ["deepseek.mjs", "cordis.patch.yml", "skills/frontend-design-fusion"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
