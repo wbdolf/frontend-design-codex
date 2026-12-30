@@ -1,4 +1,6 @@
 interface:
-  display_name: "Frontend Design Fusion"
-  short_description: "Design distinctive interfaces and verify real user workflows."
-  default_prompt: "Use $frontend-design-fusion to design and implement a polished non-generic frontend interface, then verify its main task, recovery and mobile layout in a browser."
+  display_name: "GENESIS · OMEGA Ω10.7"
+  short_description: "原创构思、立体造型、运动追踪、独立评审与真实交付"
+  default_prompt: "使用 $frontend-design-fusion 将这份真实需求做成有独立艺术指导、内页完整、双端可操作的成熟网页，并实际复核结果。"
+policy:
+  allow_implicit_invocation: true

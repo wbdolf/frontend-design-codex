@@ -1,0 +1,23 @@
+const a=require('node:assert/strict'),{open,compare}=require('../kit/workbench.js')
+;(async()=>{
+const values=new Map(),storage={getItem:k=>values.get(k)??null,setItem:(k,v)=>values.set(k,v)}
+const create=()=>open('study',{note:''},{storage}),w=create()
+let release,delayed=()=>new Promise(r=>release=r)
+const doc=w.select('A');doc.update({note:'early'})
+const slow=w.compute(delayed)
+await w.compute(s=>s.note+'!')
+release('stale');a.equal((await slow).applied,false);a.equal(w.result().value,'early!')
+doc.update({note:'edit'});a.equal(w.result(),null);doc.undo();a.equal(w.result(),null)
+const late=w.compute(delayed)
+w.select('B').update({note:'other'});w.select('A')
+release('A before switching');a.equal((await late).applied,false)
+a.equal(create().select('B').get().note,'other')
+const past=w.compute(delayed);doc.update({note:'newer'});release('past');a.equal((await past).applied,false)
+await a.rejects(w.compute(()=>{throw Error('invalid draft')}))
+a.equal(w.result(),null)
+const rows=[{id:'a',n:3},{id:'b',n:7}]
+a.deepEqual(compare(rows,rows.slice().reverse(),['n']),[])
+a.deepEqual(compare(rows,[{id:'b',n:0},{id:'d',n:1}],['n']).map(c=>c.kind),['delete','change','insert'])
+a.throws(()=>compare(rows.concat(rows),[],['n']))
+console.log('Workspace race, switching, persistence, failure and identity comparisons passed')
+})()

@@ -1,0 +1,15 @@
+'use strict'
+const {inspect}=require('../bin/motifs.cjs'),A=require('node:assert/strict')
+const list=(...texts)=>texts.map((text,i)=>({id:'x'+i,text}))
+function terms(input){return inspect(input).results.flatMap(q=>q.evidence.map(t=>t.term))}
+const texts=list('下车前有人发现两颗紫色纽扣。','起床前主人发现两颗紫色纽扣，放进鞋里。','车前照相')
+A(terms({entries:texts}).includes('人发现两颗紫色纽扣'))
+A(!terms({entries:list('甲乙。丙丁','戊乙丙己')}).length)
+A(!terms({entries:list('雨衣','雨衣'),shared:'雨衣'}).length)
+A(!terms({entries:[{id:'A',text:'灰色手套',brief:'捡到手套'},{id:'B',text:'白色手套'}]}).includes('手套'))
+A.equal(terms({entries:list('１２３４','1234')}).length,0)
+A(terms({entries:list('ＷING紫线','wing紫线')}).includes('wing紫线'))
+A(!terms({entries:list('晨露','灯光')}).length)
+A.equal(inspect({entries:list('签字签字','签字')}).results[0].evidence[0].count,2)
+for(const bad of [[],[texts[0],texts[0]],[texts[0],{id:'na',text:' '}],[texts[0],{id:'a/b',text:'x'}],Array(37).fill('a')])A.throws(()=>inspect({entries:bad}))
+console.log('motifs: 13 input, extraction and exclusion cases passed')

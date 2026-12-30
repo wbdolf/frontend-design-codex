@@ -4,21 +4,21 @@
 
 [在线试演《月亮失物处》](https://wbdolf.github.io/frontend-design-codex/) · [比较三版首屏](https://wbdolf.github.io/frontend-design-codex/editions.html)
 
-## 当前版本 · 8.5 P2（开发候选）
+## 当前版本 · GENESIS OMEGA Ω10.7
 
-[下载 8.5 P2 预发布包](https://github.com/wbdolf/frontend-design-codex/releases/tag/v8.5.0-p2) · [查看上一版 8.1 RC1](https://github.com/wbdolf/frontend-design-codex/releases/tag/v8.1.0-rc.1)
+保留 `frontend-design-fusion` 调用名，Codex 可自动选择。先从真实内容中选出关键动作，再把视觉、动画与操作结果放在一起验证。局部修订可以直接从具体障碍开始。
 
-先让候选方案用相同内容完成同一项任务，核对关键操作是否进入首稿。多页产品同时设计最弱副页，分别验证阅读、编辑、退出与状态恢复。
+- [艺术指导](skills/frontend-design-fusion/notes/voice.md) · [创意与交付](skills/frontend-design-fusion/notes/ten.md) · [视觉与运动](skills/frontend-design-fusion/notes/nine.md)
+- [形态连续性](skills/frontend-design-fusion/notes/six.md) · [动画控制](skills/frontend-design-fusion/notes/director.md) · [操作与反馈](skills/frontend-design-fusion/notes/decision.md)
+- [制作工具](skills/frontend-design-fusion/kit/) · [验证工具](skills/frontend-design-fusion/bin/) · [回归检查](skills/frontend-design-fusion/checks/)
 
-- [独立选案](skills/frontend-design-fusion/exploration/select.md) · [手机布局](skills/frontend-design-fusion/mobile/hand.md) · [专业工作台](skills/frontend-design-fusion/professional/desk.md)
-- [直接操控](skills/frontend-design-fusion/interaction/behavior.md) · [页面连续性](skills/frontend-design-fusion/continuity/pages.md) · [实时三维](skills/frontend-design-fusion/art/realtime.md)
-- [浏览器探针](skills/frontend-design-fusion/verification/probes.md) · [对照评审](skills/frontend-design-fusion/verification/compare.md)
+这是 Ω10 冻结时的制作工具版本。第八轮评审未完成，尚未证明跨题材的稳定优势。仓库中的《月亮失物处》保留为早期演示。
 
-一次陌生印刷工具题中，8.5 P1 和 P2 各独立生成两份作品，分别保存首稿和返工成品。成品阶段三位 AI 图板评审给出的六个副页前二席位中，P2 获得五席。桌面、模拟手机与操作反馈三项均各占三席。一次 P2 首稿切单失败，返工后修复。未建立跨题稳定性、真人偏好或手机真机性能结论。下方剧场与客户端记录来自早期版本。
+[历史版本 8.5 P2](https://github.com/wbdolf/frontend-design-codex/releases/tag/v8.5.0-p2)
 
 ## 安装
 
-下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留包内所有模块目录、`LICENSE` 和 `NOTICE`。从早期版本升级时，先把旧目录备份到技能搜索路径外，再复制整个新目录，避免混入已移除的模块。`agents/openai.yaml` 只提供 Codex 的展示信息，通用设计流程写在 Markdown 中。
+下载或克隆本仓库，将整个 [frontend-design-fusion](skills/frontend-design-fusion/) 文件夹复制到下表中的技能目录。复制后的结构应为 `<技能目录>/frontend-design-fusion/SKILL.md`，同级保留包内所有模块目录、`LICENSE` 和 `NOTICE`。从早期版本升级时，先把旧目录备份到技能搜索路径外，再复制整个新目录，避免混入已移除的模块。`agents/openai.yaml` 提供 Codex 的展示信息与自动调用设置，通用设计流程写在 Markdown 中。
 
 | 客户端 | 项目级目录（相对于目标项目根目录） | 个人级目录 | 在目标项目的新会话中使用 |
 | --- | --- | --- | --- |

@@ -1,0 +1,106 @@
+[
+  {
+    "tag": "selection",
+    "case": "P3.1",
+    "action": "独立改选",
+    "outcome": "win",
+    "evidence": "四次改选三胜一负",
+    "limit": "同批原型，非等完成度复做"
+  },
+  {
+    "tag": "selection",
+    "case": "P3.2",
+    "action": "独立改选",
+    "outcome": "loss",
+    "evidence": "等完成度复做一胜两负",
+    "limit": "三组，非真人"
+  },
+  {
+    "tag": "selection",
+    "case": "P3.3",
+    "action": "独立改选",
+    "outcome": "mixed",
+    "evidence": "选稿名次均分增加 0.3438",
+    "limit": "批次方向未稳定"
+  },
+  {
+    "tag": "exploration",
+    "case": "P3.4",
+    "action": "分目标探索",
+    "outcome": "mixed",
+    "evidence": "最佳稿均分最高，连续创作差异更大",
+    "limit": "仅两题"
+  },
+  {
+    "tag": "exploration",
+    "case": "P3.5",
+    "action": "分目标探索",
+    "outcome": "win",
+    "evidence": "无特征共享组获得 11/12 整件首选",
+    "limit": "存在历史对照与作者差异"
+  },
+  {
+    "tag": "tracking",
+    "case": "P3.6",
+    "action": "针对人物遮挡分层",
+    "outcome": "mixed",
+    "evidence": "运动追踪 1 到 2，整池最高分仍为 2.83",
+    "limit": "后排悬浮，常规组中途换人，单题触发"
+  },
+  {
+    "tag": "growth",
+    "case": "Omega2-02",
+    "action": "按父枝已长出的弧长定位子枝",
+    "evidence": "未完成的一节不能直接挂在终点。回溯后在风力归零时重复比对画面。",
+    "limit": "控制随机种子和渲染环境，固定延时不足以说明收束",
+    "outcome": "mixed"
+  },
+  {
+    "tag": "tracking",
+    "case": "Omega2-04",
+    "action": "同时检测人物之间和人物与界面的遮挡",
+    "evidence": "820 宽度记分牌遮住滑手，单看人物轮廓检测不到。重新放置后复验。",
+    "limit": "固定轨迹、机位和有限采样",
+    "outcome": "mixed"
+  },
+  {
+    "tag": "physics",
+    "case": "Omega2-07",
+    "action": "用每步约束误差检查快速拖动",
+    "evidence": "挂毯实鼠扯动曾造成超过 200% 伸长，修正后一次采样降至 5.69%。",
+    "limit": "没有布料自碰撞，不能推断真实材料强度",
+    "outcome": "mixed"
+  },
+  {
+    "tag": "camera",
+    "case": "Omega2-11",
+    "action": "用双主体运动包络约束镜头",
+    "evidence": "跟焦移向第二架飞行器时也检查第一架翼尖，修正窄屏裁切。",
+    "limit": "预设路线与画幅",
+    "outcome": "mixed"
+  },
+  {
+    "tag": "camera",
+    "case": "Omega2-12",
+    "action": "用孔缘的投影检验穿行路线",
+    "evidence": "沿轨道 201 个位置和三种画幅测量中央孔缘。",
+    "limit": "不能证明任意自由相机都无穿模",
+    "outcome": "mixed"
+  },
+  {
+    "tag": "editing",
+    "case": "Omega2-17",
+    "action": "以稳定行身份和输入版本决定结果归属",
+    "evidence": "异步旧稿晚到、插行比对、切换与撤销均加入测试。",
+    "limit": "模拟规则引擎，非生产服务",
+    "outcome": "mixed"
+  },
+  {
+    "tag": "export",
+    "case": "Omega2-18",
+    "action": "重读结构化导出并独立反算",
+    "evidence": "按四天三种筛选下的 CSV 核对占用率、空档与最晚开工时间。",
+    "limit": "虚构港区数据，未验证真实调度",
+    "outcome": "mixed"
+  }
+]

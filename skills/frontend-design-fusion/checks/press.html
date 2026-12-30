@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>装订操作测试件</title>
+<style>body{margin:24px}h1{font:30px Georgia,serif}button{height:46px}#veil{position:absolute;inset:0;background:#fff9}#bar{width:10px;height:52px;background:navy;transform-origin:left}</style>
+<h1>装订 Proof 0123</h1><span id="deco" aria-hidden="true">◆</span><div id="bar"></div>
+<button data-key="A:stock" id="stock">换纸</button><output>6 mm</output><div hidden id="veil"></div>
+<script src="../kit/settle.js"></script>
+<script>
+const t=Fusion.settle.track({width:6})
+t.reduce(matchMedia('(prefers-reduced-motion: reduce)').matches)
+const trigger=document.querySelector('button'),result=document.querySelector('output')
+let target=6,last,job
+function draw(now){
+ const p=t.step(last==null?0:Math.min(.05,(now-last)/1000))
+ document.querySelector('#bar').style.transform='scaleX('+p.value.width/10+')'
+ last=now
+ if(!p.rest)job=requestAnimationFrame(draw)
+}
+trigger.onclick=()=>{
+ target=15-target;result.value=target+' mm';t.aim({width:target})
+ cancelAnimationFrame(job);last=null;job=requestAnimationFrame(draw)
+}
+draw(performance.now())
+</script></html>

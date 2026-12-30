@@ -1,0 +1,16 @@
+{
+  "title": "两项选择如何改变领取时间（演示数据）",
+  "cases": {
+    "id": "id",
+    "show": ["location", "date"],
+    "act": ["location", "hour", "load"],
+    "result": ["wait", "stairs", "bay"],
+    "goals": {"wait":"min","stairs":"min"},
+    "rows": [
+      {"id":"a","location":"东门","date":"周三","hour":9,"load":"轻件","wait":7,"stairs":18,"bay":"A"},
+      {"id":"b","location":"东门","date":"周三","hour":9,"load":"重件","wait":17,"stairs":0,"bay":"D"},
+      {"id":"c","location":"南门","date":"周三","hour":9,"load":"重件","wait":9,"stairs":0,"bay":"C"},
+      {"id":"d","location":"南门","date":"周三","hour":10,"load":"重件","wait":9,"stairs":0,"bay":"C"}
+    ]
+  }
+}
