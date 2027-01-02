@@ -159,7 +159,7 @@ async function ready(page){
     }catch(e){
       report.error=String(e.stack||e).slice(0,2500)
       process.exitCode=1
-      if(!report.ranToEnd)await snap('stop','中断时所见',{live:true,allowOverflow:true}).catch(()=>{})
+      if(!report.ranToEnd&&tour.captureFailure!==false)await snap('stop','中断时所见',{live:true,allowOverflow:true}).catch(()=>{})
     }finally{
       write()
       console.log(name,report.steps.length,'frames',report.error?.split('\n')[0]||report.flow?.status||'no trace')

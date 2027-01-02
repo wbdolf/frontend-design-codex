@@ -3,8 +3,11 @@
 'use strict'
 const {path,fs}=require('./local.cjs')
 const root=path.join(__dirname,'..')
-const names={retime:'OmegaRetime',passage:'OmegaPassage',ridge:'OmegaRidge',caption:'OmegaCaption',lanes:'OmegaLanes',rescue:'OmegaRescue',after:'OmegaAfter',blocking:'OmegaBlocking',cue:'OmegaCue',ledger:'OmegaLedger',director:'OmegaDirector',workbench:'OmegaWorkbench',dynamics:'OmegaDynamics',spatial:'OmegaSpatial',atelier:'OmegaAtelier',bloom:'OmegaBloom',session:'OmegaSession',trace:'OmegaTrace'}
+const names={scene:'sceneTime',score:'scrollStory / scrollScore',retime:'OmegaRetime',passage:'OmegaPassage',ridge:'OmegaRidge',caption:'OmegaCaption',lanes:'OmegaLanes',rescue:'OmegaRescue',after:'OmegaAfter',blocking:'OmegaBlocking',cue:'OmegaCue',ledger:'OmegaLedger',director:'OmegaDirector',workbench:'OmegaWorkbench',dynamics:'OmegaDynamics',spatial:'OmegaSpatial',atelier:'OmegaAtelier',bloom:'OmegaBloom',session:'OmegaSession',trace:'OmegaTrace'}
 const available={
+  score:['scroll-score.js','scrollStory / scrollScore for reversible timelines'],
+  scene:['scene-time.js','sceneTime for local decorative layers'],
+  reading:['reading-progress.js','ES module exporting followReading'],
   retime:['retime.js','allocate time to visible travel without moving named poses'],
   passage:['passage.js','inspect the visibility and projected travel of identifiable parts'],
   ridge:['ridge.js','render two locally drawn masks in a single raking light field'], 
@@ -53,6 +56,7 @@ fs.mkdirSync(dest)
 for(const [file,buf] of contents)fs.writeFileSync(path.join(dest,file),buf,{flag:'wx'})
 console.log('Local sources: '+contents.map(f=>f[0]).join(', '))
 for(const id of ids){
-  if(id==='studio')console.log('Use studio.py with an existing Blender background process. See notes/studio.md.')
+  if(id==='reading')console.log('ES module: import {followReading} from '+JSON.stringify('./'+path.basename(dest)+'/reading-progress.js'))
+  else if(id==='studio')console.log('Use studio.py with an existing Blender background process. See notes/studio.md.')
   else console.log('<script defer src="'+path.basename(dest).replace(/[<>&"]/g,c=>'&#'+c.codePointAt(0)+';')+'/'+available[id][0]+'"></script>  '+(names[id]||'Fusion.'+id))
 }

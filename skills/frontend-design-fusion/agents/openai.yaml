@@ -1,6 +1,6 @@
 interface:
-  display_name: "GENESIS · OMEGA Ω10.7"
-  short_description: "原创构思、立体造型、运动追踪、独立评审与真实交付"
-  default_prompt: "使用 $frontend-design-fusion 将这份真实需求做成有独立艺术指导、内页完整、双端可操作的成熟网页，并实际复核结果。"
+  display_name: "GENESIS · OMEGA Ω10.7 · P21"
+  short_description: "原创网页与日常前端开发、响应式构图、空间美术、跨章节动效与真实交互复验"
+  default_prompt: "使用 $frontend-design-fusion 按我的需求设计或改进网页，保留已有功能和设计语言，实际走查关键交互并复核桌面与移动端表现。"
 policy:
   allow_implicit_invocation: true

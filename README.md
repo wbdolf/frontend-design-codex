@@ -4,7 +4,7 @@
 
 [在线试演《月亮失物处》](https://wbdolf.github.io/frontend-design-codex/) · [比较三版首屏](https://wbdolf.github.io/frontend-design-codex/editions.html)
 
-## 当前版本 · GENESIS OMEGA Ω10.7
+## 当前版本 · GENESIS OMEGA Ω10.7 P21
 
 保留 `frontend-design-fusion` 调用名，Codex 可自动选择。先从真实内容中选出关键动作，再把视觉、动画与操作结果放在一起验证。局部修订可以直接从具体障碍开始。
 
@@ -12,7 +12,9 @@
 - [形态连续性](skills/frontend-design-fusion/notes/six.md) · [动画控制](skills/frontend-design-fusion/notes/director.md) · [操作与反馈](skills/frontend-design-fusion/notes/decision.md)
 - [制作工具](skills/frontend-design-fusion/kit/) · [验证工具](skills/frontend-design-fusion/bin/) · [回归检查](skills/frontend-design-fusion/checks/)
 
-这是 Ω10 冻结时的制作工具版本。第八轮评审未完成，尚未证明跨题材的稳定优势。仓库中的《月亮失物处》保留为早期演示。
+P21 增加了[响应式布局](skills/frontend-design-fusion/notes/layout.md)、[交互回放](skills/frontend-design-fusion/notes/walk.md)、[体验评审](skills/frontend-design-fusion/notes/witness.md)和[视觉资产检查](skills/frontend-design-fusion/notes/studio.md)。日常由单人完成，独立分工和盲评需要另行授权。公开包附带 [Motion 及其 MIT 许可](skills/frontend-design-fusion/kit/motion/LICENSE.md)。GSAP 与 ScrollTrigger 可按[编排指南](skills/frontend-design-fusion/notes/whole.md)使用项目已有的授权构建。
+
+Ω10 冻结时的第八轮评审未完成，尚未证明跨题材的稳定优势。仓库中的《月亮失物处》保留为早期演示。
 
 [历史版本 8.5 P2](https://github.com/wbdolf/frontend-design-codex/releases/tag/v8.5.0-p2)
 

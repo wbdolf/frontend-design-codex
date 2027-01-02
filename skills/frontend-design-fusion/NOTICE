@@ -30,3 +30,9 @@ See LICENSE for distribution terms.
 This isolated GENESIS revision changes art direction and interaction guidance,
 presentation handover, continuous motion and local browser review tools.
 The reference documents are retained with integration notes where indicated.
+
+This P21 distribution adapts the local P14 and P21 revisions for publication.
+It adds motion studies, paired review, responsive layout, interaction replay,
+visual review and asset inspection. The local builds were for local use only.
+Motion 12.23.24 is included under the MIT license. See kit/motion/LICENSE.md
+and kit/motion/origin.json. GSAP and ScrollTrigger are not distributed here.
